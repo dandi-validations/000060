@@ -1,0 +1,131 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:07:53,379 [    INFO] Validating 98 files
+2026-12-25 14:08:07,009 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:07,140 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:07,348 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:07,887 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:07,897 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:08,192 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:08,317 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:08,852 [    INFO] [1/98] sub-365943/sub-365943_ses-20170713_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:08,855 [    INFO] [2/98] sub-365943/sub-365943_ses-20170708_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:09,145 [    INFO] [3/98] sub-365943/sub-365943_ses-20170711_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:09,142 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:08:09,361 [    INFO] [4/98] sub-365943/sub-365943_ses-20170712_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:09,593 [    INFO] [5/98] sub-365943/sub-365943_ses-20170720_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:10,006 [    INFO] [6/98] sub-365938/sub-365938_ses-20171027_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:10,188 [    INFO] [7/98] sub-365943/sub-365943_ses-20170719_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:11,347 [    INFO] [8/98] sub-365938/sub-365938_ses-20171101_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:14,052 [    INFO] [9/98] sub-365938/sub-365938_ses-20171020_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:14,448 [    INFO] [10/98] sub-365938/sub-365938_ses-20171025_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:14,869 [    INFO] [11/98] sub-365938/sub-365938_ses-20171102_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:15,167 [    INFO] [12/98] sub-365938/sub-365938_ses-20171030_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:15,361 [    INFO] [13/98] sub-365938/sub-365938_ses-20171017_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:15,472 [    INFO] [14/98] sub-365938/sub-365938_ses-20171024_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:15,769 [    INFO] [15/98] sub-365938/sub-365938_ses-20171103_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:16,637 [    INFO] [16/98] sub-365938/sub-365938_ses-20171031_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:19,650 [    INFO] [17/98] sub-365938/sub-365938_ses-20171021_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:19,800 [    INFO] [18/98] sub-365938/sub-365938_ses-20171019_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:19,856 [    INFO] [19/98] sub-359856/sub-359856_ses-20170303_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:20,688 [    INFO] [20/98] sub-359856/sub-359856_ses-20170223_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:21,220 [    INFO] [21/98] sub-359856/sub-359856_ses-20170227_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:21,448 [    INFO] [22/98] sub-359856/sub-359856_ses-20170302_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:21,548 [    INFO] [23/98] sub-359856/sub-359856_ses-20170218_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:21,682 [    INFO] [24/98] sub-359856/sub-359856_ses-20170222_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:25,014 [    INFO] [25/98] sub-359856/sub-359856_ses-20170228_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:25,067 [    INFO] [26/98] sub-359856/sub-359856_ses-20170224_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:25,406 [    INFO] [27/98] sub-359856/sub-359856_ses-20170219_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:26,039 [    INFO] [28/98] sub-359856/sub-359856_ses-20170221_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:26,239 [    INFO] [29/98] sub-359856/sub-359856_ses-20170301_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:27,228 [    INFO] [30/98] sub-359856/sub-359856_ses-20170309_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:27,647 [    INFO] [31/98] sub-359856/sub-359856_ses-20170220_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:28,021 [    INFO] [32/98] sub-353939/sub-353939_ses-20170112_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:30,614 [    INFO] [33/98] sub-353939/sub-353939_ses-20170120_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:31,354 [    INFO] [34/98] sub-353939/sub-353939_ses-20170124_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:31,800 [    INFO] [35/98] sub-353939/sub-353939_ses-20170116_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:31,924 [    INFO] [36/98] sub-353939/sub-353939_ses-20170125_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:31,962 [    INFO] [37/98] sub-353939/sub-353939_ses-20170114_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:32,639 [    INFO] [38/98] sub-353939/sub-353939_ses-20170119_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:33,029 [    INFO] [39/98] sub-353939/sub-353939_ses-20170113_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:33,590 [    INFO] [40/98] sub-353939/sub-353939_ses-20170122_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:35,599 [    INFO] [41/98] sub-353939/sub-353939_ses-20170123_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:36,635 [    INFO] [42/98] sub-353939/sub-353939_ses-20170115_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:36,899 [    INFO] [43/98] sub-359855/sub-359855_ses-20161221_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:37,385 [    INFO] [44/98] sub-359855/sub-359855_ses-20161220_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:37,688 [    INFO] [45/98] sub-359855/sub-359855_ses-20161222_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:38,262 [    INFO] [46/98] sub-365939/sub-365939_ses-20171017_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:38,292 [    INFO] [47/98] sub-365939/sub-365939_ses-20171020_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:39,035 [    INFO] [48/98] sub-365939/sub-365939_ses-20171018_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:40,963 [    INFO] [49/98] sub-365939/sub-365939_ses-20171103_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:42,008 [    INFO] [50/98] sub-365939/sub-365939_ses-20171021_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:42,142 [    INFO] [51/98] sub-365939/sub-365939_ses-20171102_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:42,513 [    INFO] [52/98] sub-365939/sub-365939_ses-20171019_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:43,186 [    INFO] [53/98] sub-365942/sub-365942_ses-20170709_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:43,676 [    INFO] [54/98] sub-365942/sub-365942_ses-20170715_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:43,789 [    INFO] [55/98] sub-365942/sub-365942_ses-20170712_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:44,841 [    INFO] [56/98] sub-365942/sub-365942_ses-20170724_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:46,255 [    INFO] [57/98] sub-365942/sub-365942_ses-20170711_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:47,185 [    INFO] [58/98] sub-365942/sub-365942_ses-20170718_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:47,697 [    INFO] [59/98] sub-365942/sub-365942_ses-20170708_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:47,752 [    INFO] [60/98] sub-365942/sub-365942_ses-20170717_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:48,476 [    INFO] [61/98] sub-365942/sub-365942_ses-20170726_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:49,043 [    INFO] [62/98] sub-365942/sub-365942_ses-20170710_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:49,453 [    INFO] [63/98] sub-365942/sub-365942_ses-20170720_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:50,991 [    INFO] [64/98] sub-365942/sub-365942_ses-20170713_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:51,531 [    INFO] [65/98] sub-365942/sub-365942_ses-20170719_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:52,722 [    INFO] [66/98] sub-365942/sub-365942_ses-20170714_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:52,789 [    INFO] [67/98] sub-365942/sub-365942_ses-20170725_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:53,628 [    INFO] [68/98] sub-353936/sub-353936_ses-20170619_behavior+ecephys+ogen.nwb: 72 issues
+2026-12-25 14:08:54,116 [    INFO] [69/98] sub-353936/sub-353936_ses-20170608_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:54,339 [    INFO] [70/98] sub-353936/sub-353936_ses-20170621_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:54,622 [    INFO] [71/98] sub-353936/sub-353936_ses-20170625_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:56,807 [    INFO] [72/98] sub-353936/sub-353936_ses-20170610_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:57,904 [    INFO] [73/98] sub-353936/sub-353936_ses-20170519_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:58,347 [    INFO] [74/98] sub-353936/sub-353936_ses-20170611_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:58,452 [    INFO] [75/98] sub-353936/sub-353936_ses-20170609_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:59,868 [    INFO] [76/98] sub-353936/sub-353936_ses-20170612_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:08:59,998 [    INFO] [77/98] sub-353936/sub-353936_ses-20170618_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:00,377 [    INFO] [78/98] sub-353936/sub-353936_ses-20170624_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:00,717 [    INFO] [79/98] sub-353936/sub-353936_ses-20170617_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:02,729 [    INFO] [80/98] sub-353936/sub-353936_ses-20170622_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:03,162 [    INFO] [81/98] sub-353938/sub-353938_ses-20170625_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:03,479 [    INFO] [82/98] sub-353936/sub-353936_ses-20170623_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:04,194 [    INFO] [83/98] sub-353938/sub-353938_ses-20170629_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:04,990 [    INFO] [84/98] sub-353938/sub-353938_ses-20170612_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:06,186 [    INFO] [85/98] sub-353938/sub-353938_ses-20170623_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:06,198 [    INFO] [86/98] sub-353938/sub-353938_ses-20170617_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:06,854 [    INFO] [87/98] sub-353938/sub-353938_ses-20170615_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:08,067 [    INFO] [88/98] sub-353938/sub-353938_ses-20170701_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:08,158 [    INFO] [89/98] sub-353938/sub-353938_ses-20170630_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:08,946 [    INFO] [90/98] sub-353938/sub-353938_ses-20170628_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:09,820 [    INFO] [91/98] sub-353938/sub-353938_ses-20170619_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:09,939 [    INFO] [92/98] sub-353938/sub-353938_ses-20170614_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:11,047 [    INFO] [93/98] sub-353938/sub-353938_ses-20170622_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:11,198 [    INFO] [94/98] sub-353938/sub-353938_ses-20170616_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:11,676 [    INFO] [95/98] sub-353938/sub-353938_ses-20170618_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:11,893 [    INFO] [96/98] sub-353938/sub-353938_ses-20170621_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:12,130 [    INFO] [97/98] sub-353938/sub-353938_ses-20170624_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:12,721 [    INFO] [98/98] sub-353938/sub-353938_ses-20170626_behavior+ecephys+ogen.nwb: 71 issues
+2026-12-25 14:09:14,307 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 7099
+By severity:
+  ERROR: 199
+  WARNING: 6802
+  INFO: 98
+By validator:
+  nwbinspector: 7001
+  dandi: 98
+By standard:
+  N/A: 7001
+  DANDI-LAYOUT: 98
+2026-12-25 14:09:14,313 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.07.50Z-4074.log
+2026-12-25 14:09:15,235 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.09.15Z-26806.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
